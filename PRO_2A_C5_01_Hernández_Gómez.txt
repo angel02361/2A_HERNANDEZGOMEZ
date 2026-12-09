@@ -1,0 +1,13 @@
+Entrada:
+​Un celular con batería baja
+​Un cargador funcional
+​Un enchufe de corriente eléctrica disponible
+​Pasos:
+​1. Toma el cargador y conecta el cable al adaptador de corriente.
+​2. Conecta el extremo del cargador al puerto de carga del celular.
+​3. Enchufa el cargador a la toma de corriente de la pared.
+​4. Verifica en la pantalla que aparezca el indicador de carga.
+​5. Espera a que la batería alcance un nivel suficiente (por ejemplo, 80 % o 100 %).
+​6. Desconecta el celular del cable y retira el cargador del enchufe.
+​Salida:
+​El celular cargado y listo para usarse.
